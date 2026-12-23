@@ -1,5 +1,0 @@
-<!DOCTYPE html><html lang="en"><meta name="robots" content="noindex,nofollow"><title>Layout checks</title><style>body{display:flex;gap:14px;margin:0;background:#eee}iframe{display:block;border:none}strong{font:16px sans-serif}</style>
-<body><script>
-const p=location.search.slice(1),path=['about','blogs'].includes(p)?'/'+p+'.html':'/';
-for(const w of [320,390,430]){const frame=document.createElement('iframe'),div=document.createElement('div'),label=document.createElement('strong');frame.width=w;frame.height=900;frame.src=path;frame.title=w+' preview';frame.onload=()=>{const doc=frame.contentDocument;label.textContent=[w,doc.title,doc.documentElement.scrollWidth>doc.documentElement.clientWidth?'overflow':'fits'].join(' · ')};div.append(label,frame);document.body.append(div)}
-</script></body></html>
