@@ -1,43 +1,9 @@
 ---
-layout: page
-title: "About Me"
+layout: null
+permalink: /about.html
 ---
-<link rel="icon" type="image/svg+xml" href="{{ '/assets/logo.svg' | relative_url }}">
-
-<style>
-.site-container {
-  max-width: 750px;
-  margin: 0 auto;
-  padding: 2em 1.5em 1.5em 1.5em;
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
-}
-.site-container h2 {
-  color: #0077B5;
-  font-weight: 700;
-  margin-top: 1.5em;
-}
-.site-container p {
-  font-size: 1.08em;
-  margin-bottom: 1.2em;
-}
-.site-container a {
-  color: #0077B5;
-  text-decoration: none;
-}
-.site-container a:hover {
-  text-decoration: underline;
-}
-</style>
-
-<div class="site-container">
-<p>Welcome to my website! My name is Pratyush and I am a data scientist, writer, traveller, and book reader with an occasional love for DOTA 2.</p>
-<p>I am always on the lookout for new and exciting things to learn, experiment with, and build. My passion for technology and innovation drives me to explore various proof-of-concept applications, and I love sharing my findings and experiences with others. If you are interested in learning about my experiments and discoveries, be sure to follow me on this blog.</p>
-<p>I write about a variety of topics, including data science, books, and automation. I believe in sharing the lessons I've learned on my personal journey, without preaching or telling others what to do. If you are interested in any of these topics, you'll enjoy reading my posts.</p>
-<p>I really enjoy travelling and frequently come across amazing stories that I simply cannot keep to myself. I'll be sure to share my experiences with you, whether it's a new place I've visited or an interesting book I've read.</p>
-<p>I currently work as a Data Scientist, where I assist in the development and scaling of predictive intelligence. Previously, I worked as a Consultant, assisting companies with advanced analytics and data science.</p>
-<p>If you'd like to connect with me, feel free to send a connection request on <a href="https://www.linkedin.com/in/kharepratyush/" target="_blank">LinkedIn</a> or check out my <a href="https://kharepratyush.medium.com/" target="_blank">Medium</a> for more stories and insights. Thanks for reading!</p>
-
-</div>
-
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About Pratyush Khare | Experience and interests</title><meta name="description" content="My work at Visa, Careem, Zynga and ZS, from healthcare analytics to search and fraud advisory."><link rel="canonical" href="https://kharepratyush.github.io/about.html"><meta property="og:type" content="website"><meta property="og:title" content="About Pratyush Khare | Experience and interests"><meta property="og:description" content="My work at Visa, Careem, Zynga and ZS, from healthcare analytics to search and fraud advisory."><meta property="og:image" content="https://kharepratyush.github.io/pratyush.webp"><meta property="og:url" content="https://kharepratyush.github.io/about.html"><link rel="icon" href="/assets/logo.svg"><link rel="stylesheet" href="/journal.css"></head>
+<body><header class="dark"><div class="wrap"><nav aria-label="Main"><a href="/" class="brand">Pratyush Khare</a><div class="navlinks"><a href="/">Home</a><a href="/about.html" aria-current="page">About</a><a href="/blogs.html">Writing</a><a href="#contact">Contact</a></div></nav><div class="top"><span class="tag">About me</span><h1>How I got here</h1><p class="intro">I started at ZS building tools for healthcare teams. Since then I’ve worked with game designers, product managers and fraud specialists. The first question I ask is always the same. What will someone do differently with this prediction?</p></div></div></header>
+<main id="main"><section class="wrap" id="experience"><div class="bar"><div><span class="tag">Experience</span><h2>From healthcare to payments</h2></div></div><div class="row"><span class="tag">Visa · Current</span><div><h3>Fraud advisory and customer intelligence</h3><p>I lead applied AI and machine learning projects for financial institutions. Our fraud advisory system cut turnaround from two to three weeks to one week. Statistical models evaluated the options, generative AI explained them and fraud specialists decided which changes to make.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7540672721647529984/">How the advisory system works ↗</a></div></div><div class="row"><span class="tag">Careem</span><div><h3>Search and discovery</h3><p>I led search and discovery work across Food and QUIK. Our learning-to-rank models increased session conversion by 1.5 percentage points. I also built a platform to compare search models and indexes using consistent evaluation criteria.</p><a href="https://medium.com/p/34fc9be6b97d">Evaluating search offline ↗</a></div></div><div class="row"><span class="tag">Zynga</span><div><h3>Player behaviour and fraud detection</h3><p>I worked on a game with more than half a million monthly active users. We used anomaly detection and weak supervision to reduce false positives in anti-cheat decisions.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7538136051719086080/">What we learned about labels ↗</a></div></div><div class="row"><span class="tag">ZS</span><div><h3>Healthcare analytics and team leadership</h3><p>I started out building tools for field teams. As an associate consultant, I built a content recommender that reduced bounce rate by 62% in an A/B test. Later, I led a team of four to six data scientists working with a global healthcare client.</p></div></div><div class="row"><span class="tag">iD Fresh Food · Consulting</span><div><h3>Demand forecasting</h3><p>On a consulting engagement, I helped design forecasts across warehouses, distribution channels, delivery vans and products.</p></div></div></section><div class="tint"><section class="wrap"><div class="bar"><div><span class="tag">Outside work</span><h2>Books, travel and the occasional game</h2></div></div><p style="max-width:62ch">I live in Dubai. Alongside my technical writing, I write about the places I visit, the books I read and what I’m learning as an Indian expat. I still make time for the occasional game of Dota 2.</p><a class="button" href="https://medium.com/p/e04a75675ea0">Read Dubai Dreams ↗</a></section></div></main>
+<footer id="contact"><div class="wrap foot"><div><span class="tag">Dubai · UAE</span><h2>Get in touch</h2></div><div class="navlinks"><a href="mailto:mailbox.pratyush@gmail.com">Email</a><a href="https://www.linkedin.com/in/kharepratyush/">LinkedIn ↗</a><a href="https://github.com/kharepratyush">GitHub ↗</a><a href="https://kharepratyush.medium.com/">Medium ↗</a></div></div></footer></body></html>

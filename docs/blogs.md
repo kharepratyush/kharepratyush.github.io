@@ -1,108 +1,18 @@
 ---
-layout: page
-title: "Blogs"
+layout: null
+permalink: /blogs.html
 ---
-
-<link rel="icon" type="image/svg+xml" href="{{ '/assets/logo.svg' | relative_url }}">
-
-<style>
-.site-container {
-  max-width: 750px;
-  margin: 0 auto;
-  padding: 2em 1.5em 1.5em 1.5em;
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
-}
-.site-container h2 {
-  color: #0077B5;
-  font-weight: 700;
-  margin-top: 1.5em;
-}
-.site-container .blog-list {
-  padding: 0;
-  margin: 0;
-}
-.site-container .blog-item {
-  margin-bottom: 2.2em;
-  padding-bottom: 1.2em;
-  border-bottom: 1px solid #e0e0e0;
-  list-style: none;
-}
-.site-container .blog-title {
-  font-size: 1.15em;
-  font-weight: 600;
-  color: #222;
-  margin-bottom: 0.2em;
-}
-.site-container .blog-meta {
-  color: #0077B5;
-  font-size: 0.98em;
-  margin-bottom: 0.4em;
-}
-.site-container .blog-desc {
-  font-size: 1.04em;
-  color: #444;
-  margin-bottom: 0.4em;
-}
-.site-container .blog-tags {
-  margin-bottom: 0.5em;
-}
-.site-container .blog-tag {
-  display: inline-block;
-  background: #f3f3f3;
-  color: #888;
-  font-size: 0.97em;
-  border-radius: 6px;
-  padding: 2px 8px;
-  margin-right: 6px;
-  margin-bottom: 2px;
-  font-family: monospace;
-  letter-spacing: 0.01em;
-}
-.site-container a {
-  color: #0077B5;
-  text-decoration: none;
-  font-weight: 500;
-}
-.site-container a:hover {
-  text-decoration: underline;
-}
-.site-container a.read-on-medium {
-  font-size: 1.13em;
-  font-weight: 600;
-  padding: 4px 14px;
-  background: #f3f3f3;
-  color: #0077B5;
-  border-radius: 6px;
-  display: inline-block;
-  margin-top: 0.3em;
-  margin-bottom: 0.2em;
-  transition: background 0.2s;
-}
-.site-container a.read-on-medium:hover {
-  background: #e0e0e0;
-  text-decoration: underline;
-}
-</style>
-
-<div class="site-container">
-
-<ul class="blog-list">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Writing | Pratyush Khare</title><meta name="description" content="Search my Medium archive and read selected LinkedIn posts about machine learning, experimentation and life in Dubai."><link rel="canonical" href="https://kharepratyush.github.io/blogs.html"><meta property="og:type" content="website"><meta property="og:title" content="Writing | Pratyush Khare"><meta property="og:description" content="Search my Medium archive and read selected LinkedIn posts about machine learning, experimentation and life in Dubai."><meta property="og:image" content="https://kharepratyush.github.io/pratyush.webp"><meta property="og:url" content="https://kharepratyush.github.io/blogs.html"><link rel="icon" href="/assets/logo.svg"><link rel="stylesheet" href="/journal.css"></head>
+<body><header class="dark"><div class="wrap"><nav aria-label="Main"><a href="/" class="brand">Pratyush Khare</a><div class="navlinks"><a href="/">Home</a><a href="/about.html">About</a><a href="/blogs.html" aria-current="page">Writing</a><a href="#contact">Contact</a></div></nav><div class="top"><span class="tag">Posts and articles</span><h1>Writing</h1><p class="intro">My notes on search, recommendations, machine learning and the occasional detour into life outside work.</p></div></div></header>
+<main id="main"><section class="wrap"><div class="bar"><div><span class="tag">LinkedIn</span><h2>Selected posts</h2></div></div><div class="grid"><a class="card" href="https://www.linkedin.com/feed/update/urn:li:activity:7540672721647529984/"><span class="tag">LinkedIn · Visa</span><h3>How we cut fraud advisory time from weeks to one</h3><p>What statistical models recommended, what the AI agent explained and why fraud experts kept the final say.</p><span class="arrow">Read on LinkedIn ↗</span></a><a class="card" href="https://www.linkedin.com/feed/update/urn:li:activity:7538136051719086080/"><span class="tag">LinkedIn · Zynga</span><h3>The problem with calling a player “normal”</h3><p>An unflagged player can still be cheating. Here’s how that gap in the labels changed the way we evaluated our anti-cheat system.</p><span class="arrow">Read on LinkedIn ↗</span></a></div></section><div class="tint"><section class="wrap" id="archive"><div class="bar"><div><span class="tag">Medium</span><h2>Article archive</h2></div></div><div class="filter" id="filter" hidden><input type="search" id="search" aria-label="Search articles" placeholder="Search titles, topics or keywords"><span id="count" role="status"></span></div>
 {% assign sorted_posts = site.data.medium_posts | sort: 'published_on' | reverse %}
 {% for post in sorted_posts %}
-  <li class="blog-item">
-    <div class="blog-title">{{ post.title }}</div>
-    <div class="blog-meta">{{ post.published_on }} · {{ post.author_name }} · ~{{ post.read_time }} min read</div>
-    <div class="blog-desc">{{ post.subtitle }}</div>
-    <div class="blog-tags">
-      {% for tag in post.tags %}
-        <span class="blog-tag">#{{ tag }}</span>
-      {% endfor %}
-    </div>
-    <a class="read-on-medium" href="{{ post.url }}" target="_blank">Read on Medium</a>
-  </li>
+<a class="story" href="{{ post.url | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}"><div><time datetime="{{ post.published_on }}">{{ post.published_on | date: "%d %b %Y" }}</time><br><small>{{ post.read_time | ceil }} min read · Medium ↗</small></div><div><h3>{{ post.title | escape }}</h3><p>{{ post.subtitle | escape }}</p></div></a>
 {% endfor %}
-</ul>
-
-</div>
+</section></div><script>
+const search=document.getElementById('search'), stories=Array.from(document.querySelectorAll('.story'));
+function filterWriting(){const q=search.value.trim().toLowerCase().split(/\s+/);let n=0;stories.forEach(a=>{const s=(a.textContent+' '+a.dataset.tags).toLowerCase();a.hidden=!q.every(word=>s.includes(word));if(!a.hidden)n++});document.getElementById('count').textContent=n===0?'No matches. Try another topic.':n+(n===1?' article':' articles')}
+document.getElementById('filter').hidden=false;search.addEventListener('input',filterWriting);filterWriting();
+</script></main>
+<footer id="contact"><div class="wrap foot"><div><span class="tag">Dubai · UAE</span><h2>Get in touch</h2></div><div class="navlinks"><a href="mailto:mailbox.pratyush@gmail.com">Email</a><a href="https://www.linkedin.com/in/kharepratyush/">LinkedIn ↗</a><a href="https://github.com/kharepratyush">GitHub ↗</a><a href="https://kharepratyush.medium.com/">Medium ↗</a></div></div></footer></body></html>
