@@ -8,4 +8,5 @@ nav:
     url: /about.html
   - title: "Blogs"
     url: /blogs.html
-
+  - title: "Consulting"
+    url: /consulting.html
