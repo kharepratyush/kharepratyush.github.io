@@ -17,3 +17,5 @@ nav .navlinks{font-size:15px;gap:clamp(14px,4.3vw,26px)}
 .button{margin-top:22px;padding:11px 18px}.bar{gap:14px;margin-bottom:22px}section,.top{padding:38px 0}.top h1{font-size:clamp(38px,10vw,54px);margin:10px 0 16px}h2{font-size:34px}h3{font-size:26px}.row,.story{gap:10px;padding:22px 0}.foot{align-items:flex-start;flex-direction:column;gap:12px;padding:32px 0}.foot .navlinks{gap:6px 18px;font-size:15px}.tag,time{font-size:11px}.card{padding:22px}.card h3{margin:12px 0}.filter{gap:10px}body{font-size:16px}
 }
 @media(max-width:360px){nav .navlinks{gap:11px;font-size:14px}.hero .tag{font-size:10px}.hero .intro{font-size:16px}.hero{gap:18px;padding:30px 0}.hero h1{font-size:36px}.photo{width:112px}}
+
+@media(max-width:730px){nav .navlinks{flex-wrap:wrap;justify-content:flex-end}}
